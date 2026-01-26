@@ -29,9 +29,8 @@ Users can add, edit, mark, and delete tasks through a clean and intuitive interf
 
 ## 📸 Screenshots
 
-> Add screenshots inside a `screenshots/` folder (optional).
+<img width="1341" height="752" alt="Screenshot 2026-01-26 123310" src="https://github.com/user-attachments/assets/e429ffc9-a7e1-4fa8-ae6f-7dcf5ccc27c4" />
 
-![To-Do App UI](screenshots/todo_app.png)
 
 ---
 
