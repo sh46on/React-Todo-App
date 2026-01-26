@@ -1,71 +1,95 @@
-# Getting Started with Create React App
+# ✅ React To-Do App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A simple and responsive **To-Do List application** built using **React.js**.  
+This project focuses on frontend concepts such as component-based architecture, state management, and user interaction.
 
-## Available Scripts
+Users can add, edit, mark, and delete tasks through a clean and intuitive interface.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 🚀 Features
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- Add new tasks
+- Edit existing tasks
+- Mark tasks as completed
+- Delete tasks
+- Responsive UI
+- Instant UI updates using React state
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 🛠 Tech Stack
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- **Frontend:** React.js
+- **Language:** JavaScript (ES6+)
+- **Styling:** CSS
+- **State Management:** React Hooks (`useState`, `useEffect`)
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 📸 Screenshots
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+> Add screenshots inside a `screenshots/` folder (optional).
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+![To-Do App UI](screenshots/todo_app.png)
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## ⚙️ Installation & Setup
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+# Clone the repository
+```
+git clone https://github.com/your-username/react-todo-app.git
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+# Navigate to project directory
+```
+cd react-todo-app
+```
+# Install dependencies
+```
+npm install
+```
+# Start development server
+```
+npm start
+```
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+# 📂 Project Structure
+```
+src/
+│── components/
+│   ├── TodoForm.js
+│   ├── TodoList.js
+│   └── TodoItem.js
+│── App.js
+│── index.js
+│── App.css
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```
 
-### Code Splitting
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+# 🌱 Learning Outcomes
 
-### Analyzing the Bundle Size
+- Understanding React component structure
+- Managing state with hooks
+- Handling user events 
+- Building reusable UI components
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+# 🔮 Future Enhancements
+- Local storage support
+- Task filtering (All / Completed / Pending)
+- Dark mode
+- Drag and drop tasks
 
-### Making a Progressive Web App
+---
+# 👤 Author
+Sharon Varghese
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+---
+# ⭐ Support
 
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
-"# React-Todo-App" 
+If you like this project, please consider giving it a ⭐ star on GitHub!
